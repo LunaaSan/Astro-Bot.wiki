@@ -24,4 +24,4 @@
 
 # Credits
 
-* [Credits](https://github.com/LunaaSan/BanditBot/wiki/Credits#credits)
+* [Credits]()
