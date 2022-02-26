@@ -9,8 +9,10 @@
 
 # Legal side
 
-* []()
-* []()
+* [Our License](https://github.com/LunaaSan/Astro-Bot/wiki/Legal-Information-%7C-Includes-(Not-limited-to)--Copyright,-Trade-Mark#our-license)
+* [Our Assets](https://github.com/LunaaSan/Astro-Bot/wiki/Legal-Information-%7C-Includes-(Not-limited-to)--Copyright,-Trade-Mark#our-assets)
+   * [Bot Emojis](https://github.com/LunaaSan/Astro-Bot/wiki/Legal-Information-%7C-Includes-(Not-limited-to)--Copyright,-Trade-Mark#bot-emojis)
+   * [Bot Avatar](https://github.com/LunaaSan/Astro-Bot/wiki/Legal-Information-%7C-Includes-(Not-limited-to)--Copyright,-Trade-Mark#bot-avatar)
 
 # Support 
 
