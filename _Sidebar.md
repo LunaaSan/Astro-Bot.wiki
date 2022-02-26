@@ -1,27 +1,14 @@
-# Main
+# Home
 
-* [Directories]()
-
-# Copyright/License
-
-   - [Copyright/License]()
+* [Astro-Bot Info](https://github.com/LunaaSan/Astro-Bot/wiki#astro-bot-)
+* [Info about this wiki](https://github.com/LunaaSan/Astro-Bot/wiki#what-does-this-wiki-provide)
+* [What is Astro-Bot?](https://github.com/LunaaSan/Astro-Bot/wiki#what-is-astro-bot)
+* [Why should I use this bot or code?](https://github.com/LunaaSan/Astro-Bot/wiki#why-should-i-use-this-bot-or-its-code)
 
 # Commands
 
-
-# Examples
-
-
-
-# Setup
-
+# Legal side
 
 # Support 
 
-* [Support Server](https://skidlunaa.repl.co/support/index.html)
-
-# To-Do List
-
 # Credits
-
-* [Credits]()
