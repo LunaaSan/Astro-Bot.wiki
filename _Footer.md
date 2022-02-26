@@ -1,1 +1,1 @@
-© 2022 Lunar Network. | [Home]() | [Credits]()
+© 2022 Lunar Network. | [Home](https://github.com/LunaaSan/Astro-Bot) | [Credits](https://github.com/LunaaSan/Astro-Bot/wiki/Credits#bot-credits) |
