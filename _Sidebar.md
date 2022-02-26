@@ -17,6 +17,7 @@
 # Support 
 
 * [Astro-Bot Support](https://github.com/LunaaSan/Astro-Bot/wiki/Support#astro-bot-support)
+* [Bot info](https://github.com/LunaaSan/Astro-Bot/wiki/Support#bot-information)
 * [How to setup](https://github.com/LunaaSan/Astro-Bot/wiki/Support#how-to-setup)
 
 # Credits
