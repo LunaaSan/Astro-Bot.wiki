@@ -17,3 +17,7 @@
 # Support 
 
 # Credits
+
+* [Bot Credits](https://github.com/LunaaSan/Astro-Bot/wiki/Credits#bot-credits)
+* [Code Credits](https://github.com/LunaaSan/Astro-Bot/wiki/Credits#code-credits)
+* [Credit Links](https://github.com/LunaaSan/Astro-Bot/wiki/Credits#credit-links)
