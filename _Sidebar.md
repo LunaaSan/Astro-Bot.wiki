@@ -7,6 +7,16 @@
 
 # Commands
 
+* [General Commands](https://github.com/LunaaSan/Astro-Bot/wiki/Commands#general-commands)
+* [Fun Commands](https://github.com/LunaaSan/Astro-Bot/wiki/Commands#fun-commands)
+    * [SFW Fun Commands](https://github.com/LunaaSan/Astro-Bot/wiki/Commands#fun-commands)
+    * [NSFW Fun Commands](https://github.com/LunaaSan/Astro-Bot/wiki/Commands#fun-commands)
+* [Moderation Commands](https://github.com/LunaaSan/Astro-Bot/wiki/Commands#moderation-commands)
+* [Tool Commands](https://github.com/LunaaSan/Astro-Bot/wiki/Commands#tool-commands)
+* [Misc Commands](https://github.com/LunaaSan/Astro-Bot/wiki/Commands#misc-commands)
+* [BotInfo Commands](https://github.com/LunaaSan/Astro-Bot/wiki/Commands#botinfo-commands)
+
+
 # Legal side
 
 * [Our License](https://github.com/LunaaSan/Astro-Bot/wiki/Legal-Information-%7C-Includes-(Not-limited-to)--Copyright,-Trade-Mark#our-license)
